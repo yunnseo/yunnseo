@@ -335,3 +335,9 @@ button.chip.c-coral[aria-pressed="true"]:hover,button.chip.c-butter[aria-pressed
 button.chip:focus-visible{outline:2px solid #111827;outline-offset:2px}
 .body-sec .text h2.lesson-co{margin-top:40px;margin-bottom:12px;font-size:var(--fs-h2);line-height:var(--lh-h2);font-weight:700;letter-spacing:-0.02em;color:var(--c-text)}
 .lesson-co{margin-top:40px}
+
+/* two-column image pairs: equal box height */
+.tri.duo{align-items:stretch}
+.tri.duo>.col{display:flex;flex-direction:column}
+.tri.duo>.col>.fi{flex:1;display:flex;align-items:center;justify-content:center;background:var(--g100,#F3F4F6)}
+.tri.duo>.col>.fi img{width:100%;height:auto;max-height:100%;object-fit:contain}
