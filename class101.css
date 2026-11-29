@@ -308,9 +308,10 @@ button.chip.c-coral:hover{background:var(--red100);border-color:var(--red500);co
 .fi{position:relative}
 .fi .ov{position:absolute;top:14px;right:14px;z-index:2;display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:999px;background:#fff;color:var(--g900,#111827);font-size:13px;font-weight:700;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.12)}
 .fi .ov:hover{background:var(--g900,#111827);color:#fff}
-.d-head .linkrow{margin-top:20px}
-.linkrow a.pri{background:#FF5A3C;color:#fff}
-.linkrow a.pri:hover{background:#e84a2d}
+.d-head .linkrow{margin:12px 0 0}
+.d-head:has(.linkrow)+.kpis{margin-top:28px}
+.linkrow a.pri{background:#2F7BE8;color:#fff}
+.linkrow a.pri:hover{background:#2468C9}
 .fn.anim .r .bar{cursor:default}
 .fn.anim .r .bar i{transition:filter .2s}
 .fn.anim .r:hover .bar i{filter:brightness(.93)}
