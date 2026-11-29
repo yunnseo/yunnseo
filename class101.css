@@ -329,3 +329,9 @@ button.chip[aria-pressed="true"]{background:#111827;color:#fff;border-color:#111
 .d-head .org .logo+span,.trow .what b .logo{margin-right:0}
 .trow .what b .logo{display:inline-flex;vertical-align:middle;margin-right:8px;position:relative;top:-1px}
 .lesson-co{margin-top:28px}
+/* chips: pressed = black for all variants */
+button.chip.c-coral[aria-pressed="true"],button.chip.c-butter[aria-pressed="true"],button.chip.c-mint[aria-pressed="true"],button.chip[aria-pressed="true"]{background:#111827;color:#fff;border-color:#111827}
+button.chip.c-coral[aria-pressed="true"]:hover,button.chip.c-butter[aria-pressed="true"]:hover,button.chip.c-mint[aria-pressed="true"]:hover{background:#111827;color:#fff;border-color:#111827}
+button.chip:focus-visible{outline:2px solid #111827;outline-offset:2px}
+.body-sec .text h2.lesson-co{margin-top:40px;margin-bottom:12px;font-size:var(--fs-h2);line-height:var(--lh-h2);font-weight:700;letter-spacing:-0.02em;color:var(--c-text)}
+.lesson-co{margin-top:40px}
