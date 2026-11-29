@@ -323,3 +323,9 @@ button.chip.c-coral,button.chip.c-butter,button.chip.c-mint{background:#fff;colo
 button.chip.c-coral:hover,button.chip.c-butter:hover,button.chip.c-mint:hover{background:#F3F4F6;border-color:#D1D5DB;color:#111827}
 button.chip[aria-pressed="true"]{background:#111827;color:#fff;border-color:#111827}
 .row:hover .tags span.t-coral,.row:hover .tags span.t-butter,.row:hover .tags span.t-mint{background:#F3F4F6;color:#4B5563}
+.hobby-grid figure{box-shadow:inset 0 0 0 1px #E5E7EB}
+.hobby-grid figure::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px #E5E7EB;pointer-events:none}
+.hobby-grid figure{position:relative}
+.d-head .org .logo+span,.trow .what b .logo{margin-right:0}
+.trow .what b .logo{display:inline-flex;vertical-align:middle;margin-right:8px;position:relative;top:-1px}
+.lesson-co{margin-top:28px}
