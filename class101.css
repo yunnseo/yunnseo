@@ -341,3 +341,6 @@ button.chip:focus-visible{outline:2px solid #111827;outline-offset:2px}
 .tri.duo>.col{display:flex;flex-direction:column}
 .tri.duo>.col>.fi{flex:1;display:flex;align-items:center;justify-content:center;background:var(--g100,#F3F4F6)}
 .tri.duo>.col>.fi img{width:100%;height:auto;max-height:100%;object-fit:contain}
+.tri.duo>.col>.fi.full{background:none}
+.tri.duo>.col>.fi.full img{height:100%;object-fit:cover}
+.sub{max-width:none}.hero .sub{max-width:none}
