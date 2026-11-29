@@ -1,10 +1,12 @@
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yunnseo&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/yunnseo"
-  width="600"
-  height="300"
-/>
+
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yunnseo&utm_content=line">
+  <img
+    src="https://render.gitanimals.org/lines/yunnseo"
+    width="120"
+    height="120"
+  />
 </a>
+  
 
 # 안녕하세요, 정윤서입니다 👋
 
