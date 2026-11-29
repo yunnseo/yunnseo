@@ -316,3 +316,9 @@ button.chip.c-coral:hover{background:var(--red100);border-color:var(--red500);co
 .fn.anim .r .bar i{transition:filter .2s}
 .fn.anim .r:hover .bar i{filter:brightness(.93)}
 .fn.anim .r:hover .bar b{font-weight:800}
+/* 태그: 컬러 없이 회색 계열로 통일 */
+.row .tags span.t-coral,.row .tags span.t-butter,.row .tags span.t-mint,.d-head .tags span.t-coral,.d-head .tags span.t-butter,.d-head .tags span.t-mint{background:#F3F4F6;color:#4B5563}
+.card .ctags .t-coral,.card .ctags .t-butter,.card .ctags .t-mint{background:#F3F4F6;color:#4B5563}
+button.chip.c-coral,button.chip.c-butter,button.chip.c-mint{background:#fff;color:#4B5563;border-color:#E5E7EB}
+button.chip.c-coral:hover,button.chip.c-butter:hover,button.chip.c-mint:hover{background:#F3F4F6;border-color:#D1D5DB;color:#111827}
+button.chip[aria-pressed="true"]{background:#111827;color:#fff;border-color:#111827}
