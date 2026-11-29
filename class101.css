@@ -322,3 +322,4 @@ button.chip.c-coral:hover{background:var(--red100);border-color:var(--red500);co
 button.chip.c-coral,button.chip.c-butter,button.chip.c-mint{background:#fff;color:#4B5563;border-color:#E5E7EB}
 button.chip.c-coral:hover,button.chip.c-butter:hover,button.chip.c-mint:hover{background:#F3F4F6;border-color:#D1D5DB;color:#111827}
 button.chip[aria-pressed="true"]{background:#111827;color:#fff;border-color:#111827}
+.row:hover .tags span.t-coral,.row:hover .tags span.t-butter,.row:hover .tags span.t-mint{background:#F3F4F6;color:#4B5563}
