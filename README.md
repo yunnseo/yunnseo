@@ -13,9 +13,6 @@
 사람을 이해하는 마음에서 출발해 **UX, 프로덕트 디자인, 그리고 그로스 마케팅**까지 일해 온 정윤서입니다.
 고객의 반응을 지표와 고객의 말로 함께 읽고, 그 안에서 믿을 수 있는 메시지를 찾는 일을 좋아합니다.
 
-🔗 **Portfolio** · [yunseojung.com](https://yunseojung.com)
-✉️ **Contact** · kayjung.dsgn@gmail.com
-
 ---
 
 ## 🥕 당근 · 당근알바 그로스매니저 인턴
