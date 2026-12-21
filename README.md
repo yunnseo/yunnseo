@@ -35,7 +35,7 @@
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🎓 Education
-- 2020.03 – 2027.02 (졸업 예정)  ·  홍익대학교  ·  시각디자인 (BFA, Visual Communication Design)
+- 2020.03 – 2027.02 (졸업 예정)  ·  홍익대학교 (서울)  ·  시각디자인 (BFA, Visual Communication Design)
 
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
