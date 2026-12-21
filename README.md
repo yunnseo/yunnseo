@@ -34,6 +34,11 @@
 
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
+### 🎓 Education
+- 2020.03 – 2027.02 (졸업 예정)  ·  홍익대학교  ·  시각디자인 (BFA, Visual Communication Design)
+
+<img src="assets/divider.svg" width="100%" height="1" alt="">
+
 ### 🤝 Communities
 - **NEXTERS** · 맛집 추천 서비스 기획 및 팀 리딩, 캐릭터 육성형 일기 서비스 기획
 - **CEOS** · 맛집 취향 큐레이팅 서비스 기획, 창업경진대회 Grade A
