@@ -16,7 +16,7 @@
 
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
-### 🥕 [당근](https://www.daangn.com) · 당근알바 그로스매니저 인턴
+### 🥕 [당근](https://jobs.daangn.com/?referrer=daangn_web&referrer_context=daangn_web.home) · 당근알바 그로스매니저 인턴
 *2026.04 – 2026.07*
 
 - **지원서 사진 등록 개선 (AI 프로필 생성)** · 유료 공고 지원자의 60.6%가 사진 없이 지원하는 문제를 발견하고, AI 프로필 생성 기능의 모델 선정, 프롬프트·에러 케이스 설계, 진입 플로우 개선을 맡았습니다. 기능 진입자 기준 생성 성공률 81.3%, 이력서 등록률 60.9%.
@@ -25,7 +25,7 @@
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🧭 Experience
-- 2026.04 – 2026.07  ·  [당근](https://www.daangn.com) (당근알바)  ·  그로스매니저 인턴
+- 2026.04 – 2026.07  ·  [당근](https://jobs.daangn.com/?referrer=daangn_web&referrer_context=daangn_web.home) (당근알바)  ·  그로스매니저 인턴
 - 2025.06 – 2025.09  ·  [Haba Agency](https://haba.agency) (London)  ·  프로덕트 디자인 인턴
 - 2024.05 – 2024.08  ·  [허밍버즈](https://www.hummingbirds.im)  ·  프로덕트 디자인 인턴
 - 2023.02 – 2024.01  ·  [와이낫에듀](https://disquiet.io/team/%EC%99%80%EC%9D%B4%EB%82%AB%EC%97%90%EB%93%80)  ·  프로덕트 디자이너
