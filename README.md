@@ -41,4 +41,4 @@
 <img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🛠 What I do
-`UX / Product Design` `Performance Marketing` `Short-form Content` `데이터 드리븐`
+`UX / Product Design` `Performance Marketing` `Content Creating` `Data-Driven` `Service-Planning`
