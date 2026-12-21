@@ -3,7 +3,7 @@
 </a>
   
 
-<img src="assets/divider.svg" width="100%" height="1" alt="">
+<br>
 
 ### 안녕하세요, 정윤서입니다 👋
 
