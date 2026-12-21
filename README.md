@@ -3,7 +3,7 @@
 </a>
   
 
-<br>
+<img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 안녕하세요, 정윤서입니다 👋
 
@@ -11,7 +11,7 @@
 고객의 반응을 지표와 보이스로 함께 읽고, 분야를 떠나서 유저/고객의 마음을 움직이는 일이라면 뭐든지 좋아합니다.
 
 
-<br>
+<img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🥕 [당근](https://www.daangn.com) · 당근알바 그로스매니저 인턴
 *2026.04 – 2026.07*
@@ -19,7 +19,7 @@
 - **지원서 사진 등록 개선 (AI 프로필 생성)** · 유료 공고 지원자의 60.6%가 사진 없이 지원하는 문제를 발견하고, AI 프로필 생성 기능의 모델 선정, 프롬프트·에러 케이스 설계, 진입 플로우 개선을 맡았습니다. 기능 진입자 기준 생성 성공률 81.3%, 이력서 등록률 60.9%.
 - **벌레잡기 시즌 수요 발굴 (시즈널 마스터)** · 12개월 약 1.07만 건의 숨은 알바 수요를 찾아내고, 신뢰 신호로 첫 구인글 발행을 늘리는 마스터 가설을 설계했습니다.
 
-<br>
+<img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🧭 Experience
 - 2026.04 – 2026.07  ·  [당근](https://www.daangn.com) (당근알바)  ·  그로스매니저 인턴
@@ -29,13 +29,13 @@
 - 2022.10 – 2023.02  ·  [KREAM](https://kream.co.kr)  ·  퍼포먼스 마케팅 인턴
 - 2022.05 – 2022.07  ·  [Toss](https://toss.im) (비바리퍼블리카)  ·  디자인 어시스턴트
 
-<br>
+<img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🤝 Communities
 - **NEXTERS** · 맛집 추천 서비스 기획 및 팀 리딩, 캐릭터 육성형 일기 서비스 기획
 - **CEOS** · 맛집 취향 큐레이팅 서비스 기획, 창업경진대회 Grade A
 
-<br>
+<img src="assets/divider.svg" width="100%" height="1" alt="">
 
 ### 🛠 What I do
 `UX / Product Design` `Performance Marketing` `Short-form Content` `Data-informed Decisions`
