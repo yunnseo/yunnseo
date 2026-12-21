@@ -1,15 +1,11 @@
-<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yunnseo&utm_content=line">
-  <img
-    src="https://render.gitanimals.org/lines/yunnseo"
-    width="120"
-    height="120"
-  />
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yunnseo&utm_content=farm">
+  <img src="assets/farm.svg" width="600" alt="GitAnimals" />
 </a>
   
 
 # 안녕하세요, 정윤서입니다 👋
 
-사람을 이해하는 마음에서 출발해 **UX, 프로덕트 디자인, 그리고 퍼포먼스 마케팅**까지 일해 온 정윤서입니다.
+사람을 이해하는 마음에서 출발해 **UX, 프로덕트 디자인, 마케팅, 그로스, 서비스 기획**까지 일해 온 정윤서입니다.
 고객의 반응을 지표와 보이스로 함께 읽고, 분야를 떠나서 유저/고객의 마음을 움직이는 일이라면 뭐든지 좋아합니다.
 
 ---
