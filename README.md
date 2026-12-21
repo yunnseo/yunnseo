@@ -26,7 +26,7 @@
 
 ### 🧭 Experience
 - 2026.04 – 2026.07  ·  [당근](https://jobs.daangn.com/?referrer=daangn_web&referrer_context=daangn_web.home) (당근알바)  ·  그로스매니저 인턴
-- 2025.06 – 2025.09  ·  [Haba Agency](https://haba.agency) (London)  ·  프로덕트 디자인 인턴
+- 2025.06 – 2025.09  ·  [Haba](https://haba.agency) (London)  ·  프로덕트 디자인 인턴
 - 2024.05 – 2024.08  ·  [허밍버즈](https://www.hummingbirds.im)  ·  프로덕트 디자인 인턴
 - 2023.02 – 2024.01  ·  [와이낫에듀](https://disquiet.io/team/%EC%99%80%EC%9D%B4%EB%82%AB%EC%97%90%EB%93%80)  ·  프로덕트 디자이너
 - 2022.10 – 2023.02  ·  [KREAM](https://kream.co.kr)  ·  퍼포먼스 마케팅 인턴
